@@ -1,0 +1,55 @@
+{
+  "id": "/MAPLAB/",
+  "name": "MapLab · Studio UEFN",
+  "short_name": "MapLab",
+  "description": "Maps RP Fortnite, systèmes Verse et interfaces sur mesure.",
+  "lang": "fr",
+  "start_url": "/MAPLAB/",
+  "scope": "/MAPLAB/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0B0D",
+  "theme_color": "#0B0B0D",
+  "icons": [
+    {
+      "src": "/MAPLAB/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/MAPLAB/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/MAPLAB/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Commander",
+      "url": "/MAPLAB/#commander",
+      "icons": [
+        {
+          "src": "/MAPLAB/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Nos maps",
+      "url": "/MAPLAB/#maps",
+      "icons": [
+        {
+          "src": "/MAPLAB/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

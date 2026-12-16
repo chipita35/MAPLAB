@@ -1,10 +1,11 @@
 // Appli MapLab : le site marche même avec une mauvaise connexion,
 // et prévient des nouvelles maps (quand le navigateur le permet).
-const CACHE = 'maplab-v2';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'og.png', 'plus.js'];
+const CACHE = 'maplab-v3';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'plus.js'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // un fichier manquant ne bloque plus l'installation
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== 'maplab-meta').map(k => caches.delete(k))))

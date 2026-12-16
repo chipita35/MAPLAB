@@ -37,8 +37,13 @@ h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 10px;text-wrap:bala
 :focus-visible{outline:3px solid var(--or);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="/MAPLAB/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="/MAPLAB/icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/MAPLAB/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MapLab">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <script>try{var tp=localStorage.getItem('atlas-theme')||'dark',th=new Date().getHours();document.documentElement.dataset.pref=tp;if(tp==='light'||(tp==='auto'&&th>=8&&th<20))document.documentElement.dataset.theme='light';if(localStorage.getItem('maplab-anim')==='off')document.documentElement.dataset.anim='off'}catch(e){}</script>
 <style>
@@ -1598,7 +1603,7 @@ footer p{margin:0}
   });
 
   // ----- 📲 appli (PWA) -----
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/MAPLAB/sw.js', { scope: '/MAPLAB/' }).catch(() => {});
   const instBtn = document.getElementById('install');
   let instEvt = null;
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); instEvt = e; instBtn.hidden = false; });
