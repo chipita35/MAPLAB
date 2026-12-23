@@ -1,7 +1,7 @@
 {
   "membres": [
     {
-      "name": "CHIPITA35",
+      "name": "CHIPITA",
       "role": "Fondateur",
       "avatar": "https://cdn.discordapp.com/avatars/1050829340641853470/a_7cc4a0d5847e029a3c50ee0357135b13.png?size=128"
     },
@@ -9,6 +9,11 @@
       "name": "Kyoto",
       "role": "Fondateur",
       "avatar": "https://cdn.discordapp.com/avatars/663443253227683841/2f9b54b554371a329a3df921d199979f.png?size=128"
+    },
+    {
+      "name": "丂ﾚひ尺ズ",
+      "role": "Modérateur",
+      "avatar": "https://cdn.discordapp.com/avatars/1549378512266334218/b7d3e6f34aad730c9a4ad24b5aa70608.png?size=128"
     }
   ]
 }
